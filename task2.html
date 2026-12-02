@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Black+Ops+One&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Niconne&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+AR+Guides&family=Rubik+Spray+Paint&display=swap" rel="stylesheet">
+    <title></title>
+
+    <style>
+        body{
+            background: beige;
+        }
+        #first{
+            position: absolute;
+            left: 600px;
+        }
+        #headd{
+            color:black;
+            font-size:40px;
+            margin-left:10px;
+        }
+        #headbtn{
+            background: beige;
+            border:1px solid rgb(66, 66, 65);
+            box-shadow: 0 0 20px cyan;
+            font-size:30px;
+            position:absolute;
+            left:200px;
+            top:34px;
+            cursor: pointer;
+        }
+        #image1{
+            position:absolute;
+            left:50px;
+        }
+        #image2{
+            position:absolute;
+            left:53px;
+            display:none;
+            
+        }
+        #off{
+            position:Absolute;
+            top:230px;
+            left:50px;
+        }
+        #on{
+            position:Absolute;
+            top:230px;
+            left:130px;
+        }
+        #counter{
+            background-color: rgb(47, 4, 65);
+            box-shadow: 0 0 50px rgb(156, 44, 156), 0 0 100px violet;
+            border-radius: 10px;
+            padding:20px;
+            position:absolute;
+            top:380px;
+            left:580px;
+            height:250px;
+        }
+        #counterhead{
+            font-size:30px;
+            font-family: "Black Ops One", system-ui;
+            color: rgb(179, 19, 19) ;
+        }
+        #number{
+            background-color: rgb(131, 44, 165);
+            box-shadow: 0 0 20px rgb(156, 44, 156), 0 0 40px violet;
+            border-radius: 10px;
+            border:2px solid rgb(65, 1, 78);
+            height:60px;
+            width:60px;
+            position:absolute;
+            top:120px;
+            left:100px;
+        }
+        #numbercont{
+            font-size:22px;
+            position:absolute;
+            top:1px;
+            left:25px;
+        }
+        #plus{
+            padding:8px;
+            width:40px;
+            position:absolute;
+            top:220px;
+            left:55px;
+            font-size:20px;
+            border:2px solid black;
+            cursor: pointer;
+        }
+        #plus:hover{
+            background-color: rgb(1, 29, 5);
+            color:beige;
+            font-weight:bold;
+            transition: 1s;
+        }
+        #minus{
+            padding:8px;
+            width:40px;
+            position:absolute;
+            top:220px;
+            left:105px;
+            font-size:20px;
+            border:2px solid black;
+            cursor: pointer;
+        }
+         #minus:hover{
+            background-color: rgb(78, 11, 20);
+            color:beige;
+            font-weight:bold;
+            transition: 1s;
+        }
+        #reset{
+            padding:8px;
+            width:70px;
+            position:absolute;
+            top:220px;
+            left:155px;
+            font-size:20px;
+            border:2px solid black;
+            cursor: pointer;
+        }
+        #reset:hover{
+            background-color: rgb(11, 1, 58);
+            color:beige;
+            font-weight:bold;
+            transition: 1s;
+        }
+        #fontsize{
+            background-color: rgb(2, 150, 150);
+            border-radius:10px;
+            padding:20px;
+            position:absolute;
+            top:780px;
+            left:300px;
+            height:320px;
+        }
+        #topic{
+            font-family: "Black Ops One", system-ui;
+            color:rgb(104, 2, 61);
+            letter-spacing: 0.5mm;
+        }
+        #para{
+            font-size:18px;
+            line-height: 10mm;
+            position: absolute;
+            left:250px;
+            text-align: justify;
+            color: black;
+            font-weight: 800;
+        }
+        #btnbox{
+            position:absolute;
+            left:40px;
+            top:10px;
+        }
+        #increase{
+            padding:8px;
+            width:40px;
+            position:absolute;
+            top:280px;
+            left:250px;
+            font-size:20px;
+            border:2px solid black;
+            cursor: pointer;   
+        }
+        #increase:hover{
+            background-color: rgb(1, 29, 5);
+            color:beige;
+            font-weight:bold;
+            transition: 0.5s;
+        }
+        #decrease{
+            padding:8px;
+            width:40px;
+            position:absolute;
+            top:280px;
+            left:330px;
+            font-size:20px;
+            border:2px solid black;
+            cursor: pointer;
+        }
+         #decrease:hover{
+            background-color: rgb(78, 11, 20);
+            color:beige;
+            font-weight:bold;
+            transition: 0.5s;
+        }
+        #Reset{
+            padding:8px;
+            width:70px;
+            position:absolute;
+            top:280px;
+            left:410px;
+            font-size:20px;
+            border:2px solid black;
+            cursor: pointer;
+        }
+        #Reset:hover{
+            background-color: rgb(11, 1, 58);
+            color:beige;
+            font-weight:bold;
+            transition: 0.5s;
+        }       
+    </style>
+</head>
+<body>
+    <section id="first">  
+                <h1 id="headd">Welcome</h1>
+                <button id="headbtn" onclick="changeText()">&rarr;</button>
+
+                <img src="assets/bulboff.png" id="image1" width="100px" height="100px;">
+                <button onclick = "bulboff()" id="off">OFF</button>    
+
+                <img src="assets/bulbon.png" id="image2" width="100px" height="100px;">
+                <button onclick = "bulbon()" id="on">ON</button>    
+    </section>
+
+
+
+        <!-- COUNTER APP -->
+    
+        <div id="counter">
+            <h1 id="counterhead">COUNTER APP</h1>
+
+            <div id="number">
+                <h1 id="numbercont">0</h1>
+            </div>
+
+            <button onclick="plus()" id="plus">+</button>
+            <button onclick="minus()" id="minus">-</button>
+            <button onclick="reset()" id="reset">Reset</button>
+
+        </div>
+        
+        <!--Font size-->
+
+        <div id="fontsize">
+            <h1 id="topic">Increament & Decreament of FONT SIZE</h1>
+            <p id="para">
+                Plus button increases the Font size. <br>
+                minus button decreases the font size. <br>
+                Reset button get back to original Font size. <br>
+            </p>
+            
+            <div id="btnbox">
+            <button onclick="increase()" id="increase">+</button>
+            <button onclick="decrease()" id="decrease">-</button>
+            <button onclick="Reset()" id="Reset">Reset</button>
+            </div>
+
+        </div>
+
+
+
+    <script>
+        function changeText(){
+            document.getElementById("headd").style.backgroundColor = "black";
+            document.getElementById("headd").style.color = "white";
+            document.getElementById("headd").innerText = "Hellooo...!";
+            document.getElementById("headbtn").style.display = "none";
+        }
+
+        function bulboff(){
+            document.getElementById("image1").style.display = "block";
+            document.getElementById("image2").style.display = "none";
+        }
+
+        function bulbon(){
+            document.getElementById("image2").style.display = "block";
+            document.getElementById("image1").style.display = "none";
+        }
+
+        let count = 0;
+
+        function plus(){
+            count++;
+            document.getElementById("numbercont").innerHTML = count;
+        }
+
+        function minus(){
+            count--;
+            document.getElementById("numbercont").innerHTML = count;
+        }
+
+        function reset(){
+            count = 0;
+            document.getElementById("numbercont").innerHTML = 0;
+        }
+
+        let size = 20;
+
+        function increase(){
+            size = size + 2;
+            document.getElementById("para").style.fontSize = size + "px";
+        }
+
+        function decrease(){
+            size = size - 2;
+            document.getElementById("para").style.fontSize = size + "px";
+
+        }
+        
+        function Reset(){
+            size = 20;
+            document.getElementById("para").style.fontSize = size + "px";
+            
+        }
+
+    </script>
+
+</body>
+</html>
